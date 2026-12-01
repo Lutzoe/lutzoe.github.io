@@ -57,13 +57,14 @@ Lutz Oettershagen
 
 * **ESPRESSO: Probabilistic Edge Strength under Triadic Pressure**  
 Lutz Oettershagen, Ilie Sarpe  
-[International Conference on Web Search and Data Mining (WSDM)](https://wsdm-conference.org/2027/), 2027
+[International Conference on Web Search and Data Mining (WSDM)](https://wsdm-conference.org/2027/), 2027  
+[arxiv:2611.40916](https://arxiv.org/abs/2611.40916)
 
 
 * **Query-Limited Community Recovery in Stochastic Block Models**  
 Sabyasachi Basu, Manuj Mukherjee, Lutz Oettershagen, Suhas Thejaswi  
 [Conference on Neural Information Processing Systems (NeurIPS)](https://neurips.cc/), 2026  
-[arxiv:2606.02055](https://arxiv.org/abs/2606.02055)
+[2606.02055](https://arxiv.org/abs/2606.02055)
 
 * **Unsupervised Multi-Scale Gromov-Wasserstein Hypergraph Alignment**  
 Lutz Oettershagen, Honglian Wang, Aristides Gionis  
