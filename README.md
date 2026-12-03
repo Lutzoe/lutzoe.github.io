@@ -1,8 +1,6 @@
 I am a [Lecturer (Assistant Professor) in Algorithms and Computing Systems at the University of Liverpool](https://www.liverpool.ac.uk/people/lutz-oettershagen/), UK.
 
-My research is in **algorithmic data analysis**, with a particular focus on **graphs and networks**. I develop efficient algorithms and learning methods for extracting structure and knowledge from complex and evolving data, combining mathematical and computational foundations with scalable methods for real-world problems.
-
-My current research interests include **temporal and dynamic networks**, **graph and network mining**, **graph representation learning**, and **adaptive and resource-aware algorithms**. I am particularly interested in algorithmic problems where information, computation, or interactions are limited or costly, as well as in multilayer and higher-order network data.
+My research focuses on the design, analysis, and engineering of algorithms for data mining, machine learning, and combinatorial optimization, with a particular emphasis on graphs and networks. I am interested in developing theoretically grounded and scalable methods for analyzing complex data, learning from limited information, and solving optimization problems under computational constraints, uncertainty, and considerations of fairness and privacy.
 
 I received my PhD from the [University of Bonn](https://www.uni-bonn.de/en), where I worked with Petra Mutzel and subsequently continued as a postdoctoral researcher. I later joined [KTH Royal Institute of Technology](https://www.kth.se/) in Stockholm as a postdoctoral researcher, working with Aristides Gionis.
 
