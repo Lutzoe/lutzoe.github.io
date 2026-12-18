@@ -38,7 +38,7 @@ Suhas Thejaswi, Juhi Kulshreshta, Lutz Oettershagen
 
 * **Top-k on a Budget: Adaptive Ranking with Weak and Strong Oracles**  
 Lutz Oettershagen  
-[arXiv:2601.20989](https://arxiv.org/abs/2601.20989), 2026
+[arxiv:2601.20989](https://arxiv.org/abs/2601.20989), 2026
 
 * **A Hierarchical Quantized Tokenization Framework for Task-Adaptive Graph Representation Learning**  
 Yang Xiang, Li Fan, Chenke Yin, Lutz Oettershagen, Chengtao Ji  
@@ -50,7 +50,8 @@ Yang Xiang, Li Fan, Chenke Yin, Lutz Oettershagen, Chengtao Ji
 
 * **ShadowNet: Streaming Differentially Private Temporal Network Generation**  
 Lutz Oettershagen  
-[ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD)](https://kdd2027.kdd.org/), 2027
+[ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD)](https://kdd2027.kdd.org/), 2027  
+[arxiv:2612.24356](https://arxiv.org/abs/2612.24356)
 
 
 * **ESPRESSO: Probabilistic Edge Strength under Triadic Pressure**  
@@ -62,7 +63,7 @@ Lutz Oettershagen, Ilie Sarpe
 * **Query-Limited Community Recovery in Stochastic Block Models**  
 Sabyasachi Basu, Manuj Mukherjee, Lutz Oettershagen, Suhas Thejaswi  
 [Conference on Neural Information Processing Systems (NeurIPS)](https://neurips.cc/), 2026  
-[2606.02055](https://arxiv.org/abs/2606.02055)
+[arxiv:2606.02055](https://arxiv.org/abs/2606.02055)
 
 * **Unsupervised Multi-Scale Gromov-Wasserstein Hypergraph Alignment**  
 Lutz Oettershagen, Honglian Wang, Aristides Gionis  
@@ -85,51 +86,51 @@ Guangyi Zhang, Lutz Oettershagen, Lixu Wang, Aristides Gionis
 * **Fair Minimum Labeling: Efficient Temporal Network Activations for Reachability and Equity**  
 Lutz Oettershagen, Othon Michail  
 [Conference on Neural Information Processing Systems (NeurIPS)](https://neurips.cc/virtual/2025/poster/116182), 2025  
-[arXiv:2510.03899](https://arxiv.org/abs/2510.03899)
+[arxiv:2510.03899](https://arxiv.org/abs/2510.03899)
 
 * **Streaming Stochastic Submodular Maximization with On-Demand User Requests**  
 Honglian Wang, Sijing Tu, Lutz Oettershagen, Aristides Gionis  
 [Conference on Neural Information Processing Systems (NeurIPS)](https://neurips.cc/virtual/2025/poster/115927), 2025  
-[arXiv:2601.10901](https://arxiv.org/abs/2601.10901)
+[arxiv:2601.10901](https://arxiv.org/abs/2601.10901)
 
 * **An Edge-Based Decomposition Framework for Temporal Networks**  
 Lutz Oettershagen, Athanasios L. Konstantinidis, Giuseppe F. Italiano  
 [ACM International Conference on Web Search and Data Mining (WSDM)](https://www.wsdm-conference.org/2025), 2025  
-[arXiv:2309.11843](https://arxiv.org/abs/2309.11843) [(code)](https://gitlab.com/tgpublic/tgkd)
+[arxiv:2309.11843](https://arxiv.org/abs/2309.11843) [(code)](https://gitlab.com/tgpublic/tgkd)
 
 * **Finding Densest Subgraphs with Edge-Color Constraints**  
 Lutz Oettershagen, Honglian Wang, Aristides Gionis  
 [The ACM Web Conference (WWW)](https://www2024.thewebconf.org/), 2024  
-[arXiv:2402.09124](https://arxiv.org/abs/2402.09124) [(code)](https://gitlab.com/densest/diverse)  
+[arxiv:2402.09124](https://arxiv.org/abs/2402.09124) [(code)](https://gitlab.com/densest/diverse)  
 
 * **A Higher-Order Temporal H-Index for Evolving Networks**  
 Lutz Oettershagen, Nils M. Kriege, Petra Mutzel  
 [ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD)](https://kdd.org/kdd2023/), 2023  
-[arXiv:2305.16001](https://arxiv.org/abs/2305.16001) [(slides)](https://gitlab.com/tgpublic/tgh/-/raw/main/kdd23_slides.pdf?ref_type=heads) [(code)](https://gitlab.com/tgpublic/tgh)
+[arxiv:2305.16001](https://arxiv.org/abs/2305.16001) [(slides)](https://gitlab.com/tgpublic/tgh/-/raw/main/kdd23_slides.pdf?ref_type=heads) [(code)](https://gitlab.com/tgpublic/tgh)
 
 * **An Index For Temporal Closeness Computation in Evolving Graphs**  
 Lutz Oettershagen, Petra Mutzel  
 [SIAM International Conference on Data Mining (SDM)](https://www.siam.org/conferences/cm/conference/sdm23), 2023  
-[arXiv:2111.10095](https://arxiv.org/abs/2111.10095) [(slides)](https://gitlab.com/tgpublic/tgindex/-/raw/main/slides.pdf?ref_type=heads) [(code)](https://gitlab.com/tgpublic/tgindex)
+[arxiv:2111.10095](https://arxiv.org/abs/2111.10095) [(slides)](https://gitlab.com/tgpublic/tgindex/-/raw/main/slides.pdf?ref_type=heads) [(code)](https://gitlab.com/tgpublic/tgindex)
 
 * **A Temporal Graphlet Kernel For Classifying Dissemination in Evolving Networks**  
 Lutz Oettershagen, Nils M. Kriege, Claude Jordan, Petra Mutzel  
 [SIAM International Conference on Data Mining (SDM)](https://www.siam.org/conferences/cm/conference/sdm23), 2023  
-[arXiv:2209.07332](https://arxiv.org/abs/2209.07332) [(slides)](https://gitlab.com/tgpublic/tgraphlet/-/raw/main/A%20Temporal%20Graphlet%20Kernel%20for%20Classifying%20Dissemination%20in%20Evolving%20Networks.pdf?ref_type=heads) [(code)](https://gitlab.com/tgpublic/tgraphlet)
+[arxiv:2209.07332](https://arxiv.org/abs/2209.07332) [(slides)](https://gitlab.com/tgpublic/tgraphlet/-/raw/main/A%20Temporal%20Graphlet%20Kernel%20for%20Classifying%20Dissemination%20in%20Evolving%20Networks.pdf?ref_type=heads) [(code)](https://gitlab.com/tgpublic/tgraphlet)
  
 * **Inferring Tie Strength in Temporal Networks**  
 Lutz Oettershagen, Athanasios L. Konstantinidis, Giuseppe F. Italiano  
 [European Conference on Machine Learning and Principles and Practice of Knowledge Discovery (ECML PKDD)](https://2022.ecmlpkdd.org/), 2022  
-[arXiv:2206.11705](https://arxiv.org/abs/2206.11705) [(slides)](https://gitlab.com/tgpublic/tgstc/-/raw/main/slides.pdf?ref_type=heads) [(code)](https://gitlab.com/tgpublic/tgstc)
+[arxiv:2206.11705](https://arxiv.org/abs/2206.11705) [(slides)](https://gitlab.com/tgpublic/tgstc/-/raw/main/slides.pdf?ref_type=heads) [(code)](https://gitlab.com/tgpublic/tgstc)
 
 * **Temporal Walk Centrality: Ranking Nodes in Evolving Networks**  
 Lutz Oettershagen, Petra Mutzel and Nils Kriege  
 [The ACM Web Conference (WWW)](https://www2022.thewebconf.org/), 2022  
-[arXiv:2202.03706](https://arxiv.org/abs/2202.03706) [(slides)](https://gitlab.com/tgpublic/twc/-/raw/main/slides.pdf?ref_type=heads) [(code)](https://gitlab.com/tgpublic/twc)
+[arxiv:2202.03706](https://arxiv.org/abs/2202.03706) [(slides)](https://gitlab.com/tgpublic/twc/-/raw/main/slides.pdf?ref_type=heads) [(code)](https://gitlab.com/tgpublic/twc)
 
 * **Spatio-Temporal Top-k Similarity Search for Trajectories in Graphs**  
 Lutz Oettershagen, Anne Driemel, Petra Mutzel, 2021  
-[arXiv:2009.06778](https://arxiv.org/abs/2009.06778) [(code)](https://gitlab.com/tgpublic/topktraj)
+[arxiv:2009.06778](https://arxiv.org/abs/2009.06778) [(code)](https://gitlab.com/tgpublic/topktraj)
 
 * **Efficient Top-k Temporal Closeness Calculation in Temporal Networks**  
 Lutz Oettershagen, Petra Mutzel  
@@ -139,22 +140,22 @@ Lutz Oettershagen, Petra Mutzel
 * **Temporal Graph Kernels for Classifying Dissemination Processes**  
 Lutz Oettershagen, Nils Kriege, Christopher Morris, Petra Mutzel  
 [SIAM International Conference on Data Mining (SDM)](https://www.siam.org/conferences/cm/conference/sdm20), 2020  
-[arXiv:1911.05496](https://arxiv.org/abs/1911.05496) [(code)](https://gitlab.com/tgpublic/tgkernel)
+[arxiv:1911.05496](https://arxiv.org/abs/1911.05496) [(code)](https://gitlab.com/tgpublic/tgkernel)
 
 * **On the Enumeration of Bicriteria Temporal Paths**  
 Petra Mutzel, Lutz Oettershagen  
 [Theory and Applications of Models of Computation (TAMC)](http://www.f.waseda.jp/watada/TAMC2019/), 2019  
-[arXiv:1812.02507](https://arxiv.org/abs/1812.02507)
+[arxiv:1812.02507](https://arxiv.org/abs/1812.02507)
 
 * **The Crossing Number of Semi-Pair-Seq-Shellable Drawings of Complete Graphs**  
 Petra Mutzel, Lutz Oettershagen  
 [Canadian Conference on Computational Geometry (CCCG)](http://www.cs.umanitoba.ca/~cccg2018/), 2018  
-[arXiv:1805.06780](https://arxiv.org/abs/1805.06780)
+[arxiv:1805.06780](https://arxiv.org/abs/1805.06780)
 
 * **The Crossing Number of Seq-Shellable Drawings of Complete Graphs**  
 Petra Mutzel, Lutz Oettershagen  
 [International Workshop on Combinatorial Algorithms (IWOCA)](https://www.comp.nus.edu.sg/~iwoca18/), 2018  
-[arXiv:1803.07515](https://arxiv.org/abs/1803.07515)
+[arxiv:1803.07515](https://arxiv.org/abs/1803.07515)
 
 
 ### Journal Articles 
@@ -185,12 +186,12 @@ Lutz Oettershagen, Nils Kriege, Christopher Morris, Petra Mutzel
 * **TGLib: An Open-Source Library for Temporal Graph Analysis**  
 Lutz Oettershagen, Petra Mutzel  
 [ICDM'22 Open Project Forum](https://www.cs.ucr.edu/~epapalex/icdm22-open-project-forum/), 2022  
-[arXiv:2209.12587](https://arxiv.org/abs/2209.12587)
+[arxiv:2209.12587](https://arxiv.org/abs/2209.12587)
 
 * **A Temporal Graphlet Kernel For Classifying Dissemination in Evolving Networks**  
 Lutz Oettershagen, Nils M. Kriege, Claude Jordan, Petra Mutzel  
 [18th International Workshop on Mining and Learning with Graphs](https://www.mlgworkshop.ml/), 2022  
-[arXiv:2209.07332](https://arxiv.org/abs/2209.07332)  
+[arxiv:2209.07332](https://arxiv.org/abs/2209.07332)  
 **Best paper award** 
 
 ### PhD Thesis
