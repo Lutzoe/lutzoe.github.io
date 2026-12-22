@@ -45,7 +45,7 @@ Yang Xiang, Li Fan, Chenke Yin, Lutz Oettershagen, Chengtao Ji
 
 * **Parallel Algorithms for Higher-Order Temporal H-Index Computation**  
 Lutz Oettershagen  
-[IEEE International Parallel & Distributed Processing Symposium](https://www.ipdps.org/)  
+[IEEE International Parallel & Distributed Processing Symposium (IPDPS)](https://www.ipdps.org/)  
 [arxiv:2611.09649](https://arxiv.org/pdf/2611.09649), 2027
 
 
